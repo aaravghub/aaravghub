@@ -1,6 +1,6 @@
 # Aarav Gupta
 
-Student engineer. Mechanical lead of **FTC team 30439, Cool Name Pending**, and a Certified SOLIDWORKS Professional (CSWP).
+Student engineer. Mechanical lead of **FTC team 30439, Cool Name Pending**, and a Certified SOLIDWORKS Professional (CSWP) since age 13.
 
 **Portfolio:** [aaravgupta.pages.dev](https://aaravgupta.pages.dev) · **LinkedIn:** [Aarav Gupta](https://www.linkedin.com/in/aaravg-gupta/)
 
